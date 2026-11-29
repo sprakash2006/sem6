@@ -72,14 +72,12 @@ export function Progress({ pct, label }) {
 
 export default function CourseCard({ course, done }) {
   const s = courseStats(course, done);
-  const lead = course.instructors.slice(0, 2).map((i) => i.name).join(", ");
   return (
     <Link to={`/course/${course.id}`} className="card">
       <Thumb course={course} />
       <div className="card-body">
         <h3 className="card-title">{course.title}</h3>
-        <p className="card-by">{lead}{course.instructors.length > 2 ? ` +${course.instructors.length - 2} more` : ""}</p>
-        <p className="card-facts">{course.lectureCount} lectures · {fmtLong(course.seconds)} total</p>
+        <p className="card-facts">{fmtLong(course.seconds)} total</p>
         <div className="card-foot">
           <Progress pct={s.pct} />
           <div className="card-foot-row"><span>{s.complete ? `${s.pct}% complete` : "Not started"}</span><span className="num">{s.complete}/{s.total}</span></div>
