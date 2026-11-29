@@ -156,12 +156,12 @@ code { font-family: var(--mono); font-size: .88em; background: var(--sunken); pa
 .card:hover .card-title { color: var(--accent); }
 .thumb { position: relative; aspect-ratio: 16 / 9; max-width: 100%; color: #fff; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
 .thumb-meta { font: 500 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
-.thumb-code { font: 800 34px/1 var(--display); letter-spacing: -.03em; position: relative; }
+.thumb-code { font: 800 34px/1 var(--display); letter-spacing: -.03em; position: relative; margin-top: auto; }
 .thumb-art { position: absolute; right: 14px; top: 50%; transform: translateY(-58%); width: 38%; max-width: 128px; color: #fff; opacity: .92; }
 .thumb-art .fill { fill: currentColor; }
 .thumb-art .soft { fill-opacity: .28; stroke: none; }
 .thumb-meta, .thumb-units { position: relative; }
-.thumb-units { display: flex; gap: 4px; }
+.thumb-units { display: flex; gap: 4px; margin-top: auto; }
 .thumb-units i { flex: 1; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .35); }
 .thumb-lg .thumb-code { font-size: 44px; }
 .t-aiml { background: var(--t-aiml); } .t-cns { background: var(--t-cns); } .t-genai { background: var(--t-genai); } .t-ip { background: var(--t-ip); }

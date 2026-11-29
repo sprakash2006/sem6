@@ -54,7 +54,6 @@ const SUBJECT_ART = {
 export function Thumb({ course, large = false }) {
   return (
     <div className={`thumb t-${course.id}${large ? " thumb-lg" : ""}`} aria-hidden="true">
-      <span className="thumb-meta">{course.modules.length} units · {fmtLong(course.seconds)}</span>
       <svg className="thumb-art" viewBox="0 0 120 120" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">{SUBJECT_ART[course.id]}</svg>
       <span className="thumb-code">{course.code}</span>
       <span className="thumb-units">{course.modules.map((m) => <i key={m.id} />)}</span>
