@@ -21,12 +21,22 @@ const SUBJECT_ART = {
       <path d="M8 112h104" strokeDasharray="4 6" />
     </g>
   ),
-  // Sparkles: generation.
+  // Transformer generating the next token: input tokens attend to the new output token.
   genai: (
-    <g>
-      <path d="M58 14c3 22 10 29 32 32-22 3-29 10-32 32-3-22-10-29-32-32 22-3 29-10 32-32z" />
-      <path d="M92 70c2 11 6 15 17 17-11 2-15 6-17 17-2-11-6-15-17-17 11-2 15-6 17-17z" />
-      <path d="M26 82c1.5 8 4.5 11 12 12.5-7.5 1.5-10.5 4.5-12 12.5-1.5-8-4.5-11-12-12.5 7.5-1.5 10.5-4.5 12-12.5z" />
+    <g transform="translate(0 7)">
+      {/* attention from each input token to the token being generated */}
+      {[[17, 3], [43, 2.25], [69, 1.5], [95, 3]].map(([x, w]) => (
+        <path key={x} d={`M${x} 90 C ${x} 62, 99 64, 99 40`} strokeWidth={w} strokeOpacity={0.35 + w / 6} />
+      ))}
+      {/* input tokens */}
+      {[8, 34, 60, 86].map((x) => <rect key={x} x={x} y="90" width="18" height="16" rx="4" className="fill" />)}
+      {/* already generated tokens */}
+      <rect x="8" y="22" width="18" height="16" rx="4" className="fill" />
+      <rect x="34" y="22" width="18" height="16" rx="4" className="fill" />
+      <rect x="60" y="22" width="18" height="16" rx="4" className="fill" />
+      {/* next token, being generated */}
+      <rect x="88" y="22" width="22" height="18" rx="5" className="fill soft" strokeDasharray="4 4" style={{ stroke: "currentColor" }} />
+      <path d="M99 4c1 5.5 3 7.5 8.5 8.5-5.5 1-7.5 3-8.5 8.5-1-5.5-3-7.5-8.5-8.5 5.5-1 7.5-3 8.5-8.5z" className="fill" />
     </g>
   ),
   // Pixel grid with a highlighted region: an image being processed.
