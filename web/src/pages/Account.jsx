@@ -1,6 +1,4 @@
-import { useEffect, useState } from "react";
 import { initials } from "../components/Header";
-import { backend } from "../lib/backend";
 import { useSession } from "../lib/session";
 import { COURSES, courseById, fmtLong } from "../data/catalog";
 
@@ -25,12 +23,6 @@ export const fmtTime = (iso) => new Date(iso).toLocaleString(undefined, { day: "
 
 export default function Account() {
   const { user, profile, progress } = useSession();
-  const [rows, setRows] = useState(null);
-  const [error, setError] = useState(null);
-
-  useEffect(() => {
-    backend.myActivity(60).then(setRows).catch((e) => setError(e.message));
-  }, []);
 
   const completed = Object.keys(progress.done).length;
   const watched = Object.values(progress.watch).reduce((a, b) => a + b, 0);
@@ -38,7 +30,7 @@ export default function Account() {
 
   return (
     <div className="page wrap page-pad stack-lg">
-      <h1 className="page-title">Account & activity</h1>
+      <h1 className="page-title">Account</h1>
       <div className="account-grid">
         <section className="panel" aria-labelledby="profile-h">
           <div className="profile-head">
@@ -70,20 +62,6 @@ export default function Account() {
         </section>
       </div>
 
-      <section className="panel" aria-labelledby="act-h">
-        <div className="row-head"><h2 id="act-h">Recent activity</h2><span className="muted">Your last 60 actions</span></div>
-        {error && <div className="alert alert-error" role="alert">{error}</div>}
-        {!rows && !error && <p className="muted"><span className="spinner" aria-hidden="true" /> Loading activity…</p>}
-        {rows && rows.length === 0 && <p className="muted">No activity yet. Open a lecture to get started.</p>}
-        {rows && rows.length > 0 && (
-          <div className="table-wrap">
-            <table className="table">
-              <thead><tr><th>When</th><th>Action</th><th>Details</th></tr></thead>
-              <tbody>{rows.map((r) => <tr key={r.id}><td className="num nowrap">{fmtTime(r.created_at)}</td><td className="nowrap">{EVENT_LABELS[r.event] || r.event}</td><td className="td-wrap">{describe(r)}</td></tr>)}</tbody>
-            </table>
-          </div>
-        )}
-      </section>
     </div>
   );
 }

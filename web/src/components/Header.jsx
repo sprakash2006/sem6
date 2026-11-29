@@ -53,7 +53,7 @@ function UserMenu() {
             <div className="menu-id"><b>{name}</b><span>{user.email}</span></div>
           </div>
           <Link role="menuitem" to="/" onClick={() => setOpen(false)}><Icon name="list" />My learning</Link>
-          <Link role="menuitem" to="/account" onClick={() => setOpen(false)}><Icon name="user" />Account & activity</Link>
+          <Link role="menuitem" to="/account" onClick={() => setOpen(false)}><Icon name="user" />Account</Link>
           {profile && profile.role === "admin" && (
             <Link role="menuitem" to="/admin" onClick={() => setOpen(false)}><Icon name="shield" />Admin</Link>
           )}
