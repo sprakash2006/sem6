@@ -91,10 +91,3 @@ export function resumePoint(c, progress) {
   const flat = flatLectures(c);
   return flat.find((v) => !progress.done[v.key]) || flat[0];
 }
-
-export const TOTALS = {
-  courses: COURSES.length,
-  modules: COURSES.reduce((n, c) => n + c.modules.length, 0),
-  lectures: ALL_LECTURES.length,
-  seconds: COURSES.reduce((n, c) => n + c.seconds, 0),
-};

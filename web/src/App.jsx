@@ -5,6 +5,7 @@ import { DEMO_MODE, isConfigured } from "./lib/supabase";
 import Header from "./components/Header";
 import { Login, Register, Verify } from "./pages/Auth";
 import Home from "./pages/Home";
+import Landing from "./pages/Landing";
 import Course from "./pages/Course";
 import Learn from "./pages/Learn";
 import Search from "./pages/Search";
@@ -36,7 +37,7 @@ function RequireAuth() {
 function GuestOnly() {
   const { user } = useSession();
   if (user === undefined) return <Splash />;
-  if (user) return <Navigate to="/" replace />;
+  if (user) return <Navigate to="/my-learning" replace />;
   return <Outlet />;
 }
 
@@ -80,10 +81,13 @@ export default function App() {
             <Route path="/register" element={<Register />} />
           </Route>
           <Route path="/verify" element={<Verify />} />
+          <Route element={<Shell />}>
+            <Route path="/" element={<Landing />} />
+          </Route>
           <Route element={<RequireAuth />}>
             <Route path="/learn/:courseId/:mi?/:vi?" element={<Learn />} />
             <Route element={<Shell />}>
-              <Route path="/" element={<Home />} />
+              <Route path="/my-learning" element={<Home />} />
               <Route path="/course/:courseId" element={<Course />} />
               <Route path="/search" element={<Search />} />
               <Route path="/account" element={<Account />} />

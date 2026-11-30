@@ -27,12 +27,10 @@ export default function Course() {
       <section className="hero">
         <div className="wrap hero-inner">
           <div className="hero-copy">
-            <nav className="crumbs" aria-label="Breadcrumb"><Link to="/">My learning</Link><Icon name="caret" size={12} /><span>{course.code}</span></nav>
+            <nav className="crumbs" aria-label="Breadcrumb"><Link to="/my-learning">My learning</Link><Icon name="caret" size={12} /><span>{course.code}</span></nav>
             <h1>{course.title}</h1>
             <p className="hero-sub">{course.summary}</p>
             <ul className="hero-facts">
-              <li><Icon name="list" />{course.modules.length} units · {course.lectureCount} lectures</li>
-              <li><Icon name="clock" />{fmtLong(course.seconds)} total length</li>
               <li><Icon name="user" />{course.instructors.length} YouTube instructors</li>
             </ul>
           </div>
@@ -44,7 +42,7 @@ export default function Course() {
           <Thumb course={course} large />
           <div className="buybox-body">
             <div className="buybox-progress">
-              <div className="between"><b className="num">{s.pct}% complete</b><span className="muted num">{s.complete}/{s.total} lectures</span></div>
+              <div className="between"><b className="num">{s.pct}% complete</b></div>
               <Progress pct={s.pct} />
             </div>
             <Link className="btn btn-primary btn-block btn-lg" to={`/learn/${course.id}/${lec.mi}/${lec.vi}`}>{ctaLabel}</Link>
@@ -53,7 +51,7 @@ export default function Course() {
               <span>{lec.title}</span>
             </div>
             <ul className="buybox-includes">
-              <li><Icon name="play" size={14} />{fmtLong(course.seconds)} of on-demand video</li>
+              <li><Icon name="play" size={14} />Hand-picked lectures, unit by unit</li>
               <li><Icon name="check" size={14} />Progress saved to your account</li>
               <li><Icon name="note" size={14} />Private notes on every lecture</li>
             </ul>

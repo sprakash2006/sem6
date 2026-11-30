@@ -4,7 +4,7 @@ import { Logo } from "../components/Header";
 import Icon from "../components/Icon";
 import { backend } from "../lib/backend";
 import { DEMO_MODE, isValidEmail } from "../lib/supabase";
-import { TOTALS, fmtLong } from "../data/catalog";
+import { COURSES } from "../data/catalog";
 
 function AuthLayout({ title, subtitle, children }) {
   return (
@@ -13,12 +13,9 @@ function AuthLayout({ title, subtitle, children }) {
         <Logo />
         <div className="auth-pitch">
           <h2>Prepare for your end-semester exams, one unit at a time.</h2>
-          <p>Every unit of AIML, Cryptography & Network Security, Generative AI, Image Processing and High Level Design, organised into courses with progress tracking.</p>
-          <dl className="auth-stats">
-            <div><dt>Courses</dt><dd className="num">{TOTALS.courses}</dd></div>
-            <div><dt>Lectures</dt><dd className="num">{TOTALS.lectures}</dd></div>
-            <div><dt>Of video</dt><dd className="num">{fmtLong(TOTALS.seconds)}</dd></div>
-          </dl>
+          <ul className="auth-subjects">
+            {COURSES.map((c) => <li key={c.id}><span className={`auth-dot t-${c.id}`} aria-hidden="true" />{c.title}</li>)}
+          </ul>
         </div>
         <p className="auth-note">Free for anyone with an email address.</p>
       </aside>
@@ -84,7 +81,7 @@ export function Login() {
       await backend.recordLogin();
       const u = await backend.getUser();
       if (u) backend.logEvent(u.id, "login", { method: "password" }).catch(() => {});
-      navigate((location.state && location.state.from) || "/", { replace: true });
+      navigate((location.state && location.state.from) || "/my-learning", { replace: true });
     } catch (err) {
       if (err.code === "email_not_confirmed") setNeedsVerify(true);
       setError(err.message);
@@ -230,7 +227,7 @@ export function Verify() {
         backend.logEvent(u.id, "email_verified", {}).catch(() => {});
         backend.logEvent(u.id, "login", { method: "otp" }).catch(() => {});
       }
-      navigate("/", { replace: true });
+      navigate("/my-learning", { replace: true });
     } catch (err) { setError(err.message); setCode(""); inputRef.current && inputRef.current.focus(); }
     finally { setBusy(false); }
   };
@@ -258,7 +255,7 @@ export function Verify() {
           <input ref={inputRef} id="otp" className="input input-otp num" inputMode="numeric" autoComplete="one-time-code" maxLength={10} value={code}
             onChange={(e) => { const v = e.target.value.replace(/\D/g, "").slice(0, 10); setCode(v); }} placeholder="Enter code" aria-describedby="otp-hint" />
         </Field>
-        <p className="field-hint" id="otp-hint"><Icon name="mail" size={14} /> Check your college inbox and spam folder for an email from End-Sem Academy.</p>
+        <p className="field-hint" id="otp-hint"><Icon name="mail" size={14} /> Check your inbox and spam folder for an email from End-Sem Academy.</p>
         <button className="btn btn-primary btn-block" type="submit" disabled={busy || code.length < 6}>
           {busy ? <><span className="spinner" aria-hidden="true" />Verifying</> : "Verify and continue"}
         </button>

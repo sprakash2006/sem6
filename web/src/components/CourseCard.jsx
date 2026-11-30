@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { courseStats, fmtLong } from "../data/catalog";
+import { courseStats } from "../data/catalog";
 
 // Line illustrations drawn for each subject (white on the course colour).
 const SUBJECT_ART = {
@@ -87,10 +87,9 @@ export default function CourseCard({ course, done }) {
       <Thumb course={course} />
       <div className="card-body">
         <h3 className="card-title">{course.title}</h3>
-        <p className="card-facts">{fmtLong(course.seconds)} total</p>
         <div className="card-foot">
           <Progress pct={s.pct} />
-          <div className="card-foot-row"><span>{s.complete ? `${s.pct}% complete` : "Not started"}</span><span className="num">{s.complete}/{s.total}</span></div>
+          <div className="card-foot-row"><span>{s.complete ? `${s.pct}% complete` : "Not started"}</span></div>
         </div>
       </div>
     </Link>

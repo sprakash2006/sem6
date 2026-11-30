@@ -52,7 +52,7 @@ function UserMenu() {
             <span className="avatar avatar-lg">{initials(profile && profile.full_name, user.email)}</span>
             <div className="menu-id"><b>{name}</b><span>{user.email}</span></div>
           </div>
-          <Link role="menuitem" to="/" onClick={() => setOpen(false)}><Icon name="list" />My learning</Link>
+          <Link role="menuitem" to="/my-learning" onClick={() => setOpen(false)}><Icon name="list" />My learning</Link>
           <Link role="menuitem" to="/account" onClick={() => setOpen(false)}><Icon name="user" />Account</Link>
           {profile && profile.role === "admin" && (
             <Link role="menuitem" to="/admin" onClick={() => setOpen(false)}><Icon name="shield" />Admin</Link>
@@ -68,9 +68,25 @@ export default function Header() {
   const [params] = useSearchParams();
   const [q, setQ] = useState(params.get("q") || "");
   const navigate = useNavigate();
-  const { log } = useSession();
+  const { user, log } = useSession();
 
   useEffect(() => { setQ(params.get("q") || ""); }, [params]);
+
+  if (!user) {
+    return (
+      <header className="topbar">
+        <div className="topbar-inner">
+          <Logo />
+          {user === null && (
+            <div className="guest-actions">
+              <Link className="btn btn-secondary btn-sm" to="/login">Log in</Link>
+              <Link className="btn btn-primary btn-sm" to="/register">Sign up</Link>
+            </div>
+          )}
+        </div>
+      </header>
+    );
+  }
 
   const submit = (e) => {
     e.preventDefault();
@@ -89,7 +105,8 @@ export default function Header() {
           <input id="site-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search lectures, e.g. RSA, k-means, histogram" aria-label="Search lectures" />
         </form>
         <nav className="topnav" aria-label="Main">
-          <NavLink to="/" end>My learning</NavLink>
+          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/my-learning">My learning</NavLink>
         </nav>
         <UserMenu />
       </div>

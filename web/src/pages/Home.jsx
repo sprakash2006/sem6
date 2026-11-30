@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import CourseCard, { Progress, Thumb } from "../components/CourseCard";
 import Icon from "../components/Icon";
 import { useSession } from "../lib/session";
-import { COURSES, TOTALS, courseStats, fmtLong, resumePoint } from "../data/catalog";
+import { COURSES, courseStats, fmtLong, resumePoint } from "../data/catalog";
 
 export default function Home() {
   const { user, profile, progress } = useSession();
@@ -21,9 +21,9 @@ export default function Home() {
             <p>{completeAll ? "Keep the momentum going. Your exams cover every unit below." : "Start with any course. Each one follows your syllabus unit by unit."}</p>
           </div>
           <dl className="welcome-stats">
-            <div><dt>Lectures completed</dt><dd className="num">{completeAll}<span>/{TOTALS.lectures}</span></dd></div>
+            <div><dt>Lectures completed</dt><dd className="num">{completeAll}</dd></div>
             <div><dt>Time watched</dt><dd className="num">{fmtLong(watched)}</dd></div>
-            <div><dt>Courses started</dt><dd className="num">{started.length}<span>/{TOTALS.courses}</span></dd></div>
+            <div><dt>Courses started</dt><dd className="num">{started.length}</dd></div>
           </dl>
         </div>
       </section>
@@ -56,7 +56,6 @@ export default function Home() {
         <section aria-labelledby="all-h">
           <div className="row-head">
             <h2 id="all-h">All courses</h2>
-            <span className="muted num">{TOTALS.courses} courses · {TOTALS.modules} units · {TOTALS.lectures} lectures</span>
           </div>
           <div className="course-grid">
             {COURSES.map((c) => <CourseCard key={c.id} course={c} done={progress.done} />)}

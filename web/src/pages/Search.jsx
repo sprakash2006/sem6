@@ -37,7 +37,7 @@ export default function Search() {
           <Icon name="search" size={28} />
           <h2>No lectures match “{q}”</h2>
           <p className="muted">Try a shorter or more general term, or check the spelling. Searches cover lecture titles, unit names and instructors.</p>
-          <Link className="btn btn-secondary" to="/">Browse all courses</Link>
+          <Link className="btn btn-secondary" to="/my-learning">Browse all courses</Link>
         </div>
       )}
       {Object.entries(byCourse).map(([cid, rows]) => (
