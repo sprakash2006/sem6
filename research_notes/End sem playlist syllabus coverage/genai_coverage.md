@@ -1,8 +1,8 @@
-# Generative AI (MDM) — Playlist vs VIT Pune Official Syllabus: End-Sem Theory Coverage Audit
+# Generative AI — Playlist vs VIT Pune Official Syllabus: End-Sem Theory Coverage Audit
 
 Course audited: `genai` in `C:\Users\praka\AX-----Projects-----XA\endsem-academy\courses.js` (modules genai-u1 … genai-u6, 72 lectures). Lecture numbers below are 1-based positions inside each module's `lectures` array.
 
-## What is the official VIT Pune syllabus (unit-wise) for the Generative AI MDM course?
+## What is the official VIT Pune syllabus (unit-wise) for the Generative AI course?
 
 ### Takeaway
 Found it. It is the official syllabus. The course is **"CSM: GenAI"**, offered as a Multi-Disciplinary Minor (MDM) in **T.Y. Semester VI**, in VIT Pune's *Structure & Syllabus, B.Tech (Computer Engineering), w.e.f. AY 2026-27*, pages 138–141. Its six unit titles match the playlist's module titles word for word. Theory carries 28 hours in total: U1 5h, U2 6h, U3 5h, U4 5h, U5 4h, U6 3h.

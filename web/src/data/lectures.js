@@ -2149,7 +2149,7 @@ const COURSES = [
  {
   "id": "genai",
   "code": "GenAI",
-  "title": "Generative AI (MDM)",
+  "title": "Generative AI",
   "summary": "How generative models work: GANs and VAEs, transformers and attention, large language models, prompt engineering and real applications.",
   "modules": [
    {
