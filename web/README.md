@@ -1,6 +1,6 @@
 # End-Sem Academy
 
-A course platform for VIT students' end-semester preparation: 4 courses (AIML, CNS, Generative AI, Image Processing), 22 units and 525 lectures streamed from YouTube. Only `@vit.edu` emails can register, and every account is confirmed with a 6-digit email code. Progress, notes and every action are stored in Supabase.
+A course platform for VIT students' end-semester preparation: 5 courses (AIML, CNS, Generative AI, Image Processing, HLD), 30 units and 625 lectures streamed from YouTube. Only `@vit.edu` emails can register, and every account is confirmed with a 6-digit email code. Progress, notes and every action are stored in Supabase.
 
 Built with React 18, Vite, React Router and Supabase (Auth and Postgres).
 

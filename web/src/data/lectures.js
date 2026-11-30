@@ -3603,6 +3603,670 @@ const COURSES = [
     ]
    }
   ]
+ },
+ {
+  "id": "hld",
+  "code": "HLD",
+  "title": "High Level Design (System Design)",
+  "summary": "Networking, APIs, databases, caching, sharding, messaging and distributed-systems patterns, then end-to-end system design case studies.",
+  "modules": [
+   {
+    "id": "hld-u1",
+    "code": "HLD-U1",
+    "title": "Foundations, Networking & Load Balancing",
+    "lectures": [
+     {
+      "id": "i7twT3x5yv8",
+      "title": "System Design Interview: A Step-By-Step Guide",
+      "duration": "9:54",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "FkLAEAcQXcc",
+      "title": "How to Answer Any System Design Interview (The Delivery Framework)",
+      "duration": "14:22",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "27r4Bzuj5NQ",
+      "title": "Everything You Need to Know About DNS: Crash Course System Design #4",
+      "duration": "5:45",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "P6SZLcGE4us",
+      "title": "Top 8 Most Popular Network Protocols Explained",
+      "duration": "6:25",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "uwoD5YsGACg",
+      "title": "TCP vs UDP Comparison",
+      "duration": "4:37",
+      "channel": "PowerCert Animated Videos"
+     },
+     {
+      "id": "lJ4NEMNBeS4",
+      "title": "Mastering Latency Metrics: P90, P95, P99 | System Design",
+      "duration": "6:41",
+      "channel": "ByteMonk"
+     },
+     {
+      "id": "xpDnVSmNFX0",
+      "title": "System Design BASICS: Horizontal vs. Vertical Scaling",
+      "duration": "7:56",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "K0Ta65OqQkY",
+      "title": "What is LOAD BALANCING? ⚖️",
+      "duration": "13:50",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "O_DfHBPYLTA",
+      "title": "Layer 4 vs Layer 7 Load Balancer | Stop Guessing in Interviews",
+      "duration": "12:36",
+      "channel": "IT k Funde"
+     },
+     {
+      "id": "4NB0NDtOwIQ",
+      "title": "Proxy vs Reverse Proxy (Real-world Examples)",
+      "duration": "5:17",
+      "channel": "ByteByteGo"
+     }
+    ]
+   },
+   {
+    "id": "hld-u2",
+    "code": "HLD-U2",
+    "title": "APIs, Real-time Communication & Auth",
+    "lectures": [
+     {
+      "id": "yWzKJPw_VzM",
+      "title": "What Is GraphQL? REST vs. GraphQL",
+      "duration": "5:15",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "gnchfOojMk4",
+      "title": "What is RPC? gRPC Introduction.",
+      "duration": "6:09",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "DQ57zYedMdQ",
+      "title": "API Design in System Design Interviews w/ Meta Staff Engineer",
+      "duration": "28:40",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "WS352jTTkPU",
+      "title": "WebSockets vs Polling vs Server Sent Events",
+      "duration": "27:24",
+      "channel": "Piyush Garg"
+     },
+     {
+      "id": "fyTxwIa-1U0",
+      "title": "Session Vs JWT: The Differences You May Not Know!",
+      "duration": "7:00",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "ZV5yTm4pT8g",
+      "title": "OAuth 2 Explained In Simple Terms",
+      "duration": "4:32",
+      "channel": "ByteByteGo"
+     }
+    ]
+   },
+   {
+    "id": "hld-u3",
+    "code": "HLD-U3",
+    "title": "Databases, Caching & Storage",
+    "lectures": [
+     {
+      "id": "_Ss42Vb1SU4",
+      "title": "SQL vs. NoSQL Explained (in 4 Minutes)",
+      "duration": "4:01",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "TUcPS6dsWx4",
+      "title": "Data Modeling in System Design Interviews w/ Meta Staff Engineer",
+      "duration": "30:35",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "BHCSL_ZifI0",
+      "title": "DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index, and more!",
+      "duration": "14:16",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "I6jB0nM9SKU",
+      "title": "The Secret Sauce Behind NoSQL: LSM Tree",
+      "duration": "7:35",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "GAe5oB742dw",
+      "title": "ACID Properties in Databases With Examples",
+      "duration": "4:57",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "-gxyut1VLcs",
+      "title": "Isolation Levels in Database Management Systems",
+      "duration": "10:20",
+      "channel": "Edredo for Learners"
+     },
+     {
+      "id": "dGAgxozNWFE",
+      "title": "Cache Systems Every Developer Should Know",
+      "duration": "5:48",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "1NngTUYPdpI",
+      "title": "Caching in System Design Interviews w/ Meta Staff Engineer",
+      "duration": "30:14",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "EIAbTpz-vnw",
+      "title": "Thundering Herd Problem Explained! - System Design",
+      "duration": "14:04",
+      "channel": "Piyush Garg"
+     },
+     {
+      "id": "fmT5nlEkl3U",
+      "title": "Redis Deep Dive w/ a Ex-Meta Senior Manager",
+      "duration": "31:00",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "RI9np1LWzqw",
+      "title": "What Is A CDN? How Does It Work?",
+      "duration": "4:24",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "RvaMHMxHjp4",
+      "title": "Object Storage in System Design Interviews w/ Ex-Meta Staff Engineer",
+      "duration": "12:37",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "PuZvF2EyfBM",
+      "title": "Elasticsearch Deep Dive w/ a Ex-Meta Senior Manager for System Design Interviews",
+      "duration": "44:03",
+      "channel": "Hello Interview"
+     }
+    ]
+   },
+   {
+    "id": "hld-u4",
+    "code": "HLD-U4",
+    "title": "Replication, Sharding & Consistency",
+    "lectures": [
+     {
+      "id": "bI8Ry6GhMSE",
+      "title": "Database Replication Explained (in 5 Minutes)",
+      "duration": "5:02",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "DAONthD50g0",
+      "title": "Quorums - Leaderless Replication Continued | Systems Design Interview 0 to 1 with Ex-Google SWE",
+      "duration": "10:50",
+      "channel": "Jordan has no life"
+     },
+     {
+      "id": "5faMjKuB9bc",
+      "title": "What is DATABASE SHARDING?",
+      "duration": "8:56",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "L521gizea4s",
+      "title": "Sharding in System Design Interviews w/ Meta Staff Engineer",
+      "duration": "30:34",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "zaRkONvyGr8",
+      "title": "What is CONSISTENT HASHING and Where is it used?",
+      "duration": "10:50",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "VdrEq0cODu4",
+      "title": "CAP Theorem in System Design Interviews",
+      "duration": "13:56",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "g3BV_holJK4",
+      "title": "Design a Unique Id Generator in a Distributed System - System Design Interview - Snowflake Algorithm",
+      "duration": "5:51",
+      "channel": "LeetJourney"
+     },
+     {
+      "id": "IujMVjKvWP4",
+      "title": "Understand RAFT without breaking your brain",
+      "duration": "8:51",
+      "channel": "ankush"
+     }
+    ]
+   },
+   {
+    "id": "hld-u5",
+    "code": "HLD-U5",
+    "title": "Messaging, Microservices & Distributed Patterns",
+    "lectures": [
+     {
+      "id": "oUJbuFMyBDk",
+      "title": "What is a MESSAGE QUEUE and Where is it used?",
+      "duration": "9:59",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "-RDyEFvnTXI",
+      "title": "Apache Kafka Fundamentals You Should Know",
+      "duration": "4:55",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "DU8o-OTeoCc",
+      "title": "Kafka System Design Deep Dive w/ a Ex-Meta Staff Engineer",
+      "duration": "43:31",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "V0c0qAP7sWk",
+      "title": "Kafka Delivery Semantics | At-Least-Once, At-Most-Once & Exactly-Once",
+      "duration": "7:25",
+      "channel": "Irtiza Hafiz"
+     },
+     {
+      "id": "7IFJb-uLEaI",
+      "title": "What are MicroServices? When & Why is it used? | Monolithic vs Microservices Architecture",
+      "duration": "9:15",
+      "channel": "Apna College"
+     },
+     {
+      "id": "dkgxvnk8cWw",
+      "title": "API GATEWAY and Microservices Architecture | How API Gateway act as a Single Entry Point?",
+      "duration": "23:18",
+      "channel": "Concept && Coding - by Shrayansh"
+     },
+     {
+      "id": "UC5xf8FbdJc",
+      "title": "Back-Of-The-Envelope Estimation / Capacity Planning",
+      "duration": "8:32",
+      "channel": "ByteByteGo"
+     },
+     {
+      "id": "D3XhDu--uoI",
+      "title": "System Design: Concurrency Control in Distributed System | Optimistic & Pessimistic Concurrency Lock",
+      "duration": "1:04:45",
+      "channel": "Concept && Coding - by Shrayansh"
+     },
+     {
+      "id": "qY4MfWv01pI",
+      "title": "How Distributed Lock works | ft Redis | System Design",
+      "duration": "10:24",
+      "channel": "ByteMonk"
+     },
+     {
+      "id": "XAccGbtl3Z8",
+      "title": "Idempotency - What it is and How to Implement it",
+      "duration": "8:05",
+      "channel": "Alex Hyett"
+     },
+     {
+      "id": "DOFflggE_0Q",
+      "title": "Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern",
+      "duration": "14:46",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "T5pu0lH2Dwc",
+      "title": "Transactional Outbox Pattern in System Design",
+      "duration": "17:36",
+      "channel": "Piyush Garg"
+     },
+     {
+      "id": "5KN_feUhtTM",
+      "title": "Change Data Capture (CDC) Explained (with examples)",
+      "duration": "8:18",
+      "channel": "Irtiza Hafiz"
+     },
+     {
+      "id": "i2eVTk2Fb40",
+      "title": "What is Event Sourcing and CQRS? (EDA - part 3)",
+      "duration": "8:13",
+      "channel": "A Dev' Story"
+     },
+     {
+      "id": "dJI2saoM5_k",
+      "title": "Circuit Breaker Pattern in Microservices",
+      "duration": "9:54",
+      "channel": "ByteMonk"
+     },
+     {
+      "id": "umm-MyCl3Q4",
+      "title": "Observability Crash Course: Logs, Metrics, Traces Explained",
+      "duration": "35:50",
+      "channel": "System Design Lab"
+     }
+    ]
+   },
+   {
+    "id": "hld-u6",
+    "code": "HLD-U6",
+    "title": "Specialised Data Structures & Interview Patterns",
+    "lectures": [
+     {
+      "id": "IgyU0iFIoqM",
+      "title": "Data Structures for Big Data in Interviews - Bloom Filters, Count-Min Sketch, HyperLogLog",
+      "duration": "25:51",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "dQXdSxn7d1g",
+      "title": "Proximity Search & Geospatial Indexes Explained",
+      "duration": "17:07",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "Fq73E8DQprc",
+      "title": "Vector Databases Explained for System Design Interviews",
+      "duration": "24:34",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "Rd_2oviGqnA",
+      "title": "8 Patterns to Pass Your System Design Interview",
+      "duration": "12:26",
+      "channel": "Hello Interview"
+     }
+    ]
+   },
+   {
+    "id": "hld-u7",
+    "code": "HLD-U7",
+    "title": "Case Studies I: Core Services, Social & Commerce",
+    "lectures": [
+     {
+      "id": "iUU4O1sWtJA",
+      "title": "Beginner System Design Interview: Design Bitly w/ a Ex-Meta Staff Engineer",
+      "duration": "59:30",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "j1CZ5vSU3CQ",
+      "title": "System Design of Pastebin like Services",
+      "duration": "19:59",
+      "channel": "TalkToMentors"
+     },
+     {
+      "id": "MIJFyUPG4Z4",
+      "title": "Design a Distributed Rate Limiter w/ a Ex-Meta Staff Engineer: System Design Breakdown",
+      "duration": "55:58",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "fhdPyoO6aXI",
+      "title": "System Design Interview: Design Ticketmaster w/ a Ex-Meta Staff Engineer",
+      "duration": "58:39",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "uamf0wRMx5o",
+      "title": "✅ System Design 2: Design Ticket Booking System like BookMyShow, District / HLD / LLD",
+      "duration": "46:29",
+      "channel": "InterviewWithBunny"
+     },
+     {
+      "id": "cr6p0n0N-VA",
+      "title": "Design Whatsapp: System Design Interview w/ a Ex-Meta Senior Manager",
+      "duration": "58:12",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "Qj4-GruzyDU",
+      "title": "Design FB News Feed System Design Interview w/ ex: Meta Senior Manager",
+      "duration": "26:12",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "Nfa-uUHuFHg",
+      "title": "System Design Interview Walkthrough: Design Twitter",
+      "duration": "23:04",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "QmX2NPkJTKg",
+      "title": "Designing INSTAGRAM: System Design of News Feed",
+      "duration": "24:29",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "us0qySiUsGU",
+      "title": "System design : Design Autocomplete or Typeahead Suggestions for Google search",
+      "duration": "19:42",
+      "channel": "Tushar Roy - Coding Made Simple"
+     },
+     {
+      "id": "_UZ1ngy-kOI",
+      "title": "Design Dropbox or Google Drive w/ a Ex-Meta Staff Engineer System Design Interview",
+      "duration": "58:08",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "lsKU38RKQSo",
+      "title": "Design Uber w/ a Ex-Meta Staff Engineer: System Design Interview breakdown",
+      "duration": "1:03:05",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "nHh3DnjnPig",
+      "title": "System Design of a Delivery System like Zomato with @Keerti Purswani",
+      "duration": "25:41",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "CUwt9_l0DOg",
+      "title": "Notification Service System Design Interview Question to handle Billions of users & Notifications",
+      "duration": "20:32",
+      "channel": "codeKarle"
+     },
+     {
+      "id": "U2Acfwcah80",
+      "title": "Flash Sale System: System Design Interview (Stripe & Amazon Offers)",
+      "duration": "20:20",
+      "channel": "TechPrep"
+     },
+     {
+      "id": "EpASu_1dUdE",
+      "title": "Amazon System Design | Flipkart System Design | System Design Interview Question",
+      "duration": "33:01",
+      "channel": "codeKarle"
+     },
+     {
+      "id": "m6DtqSb1BDM",
+      "title": "Build a robust Payments service using Idempotency Keys",
+      "duration": "16:36",
+      "channel": "Arpit Bhayani"
+     },
+     {
+      "id": "fqySz1Me2pI",
+      "title": "System Design of UPI Payments",
+      "duration": "25:25",
+      "channel": "Piyush Garg"
+     }
+    ]
+   },
+   {
+    "id": "hld-u8",
+    "code": "HLD-U8",
+    "title": "Case Studies II: Media, Search, Location & More",
+    "lectures": [
+     {
+      "id": "IUrQ5_g3XKs",
+      "title": "System Design Interview: Design YouTube",
+      "duration": "42:39",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "VvZf7lISfgs",
+      "title": "System Design Interview: Design Netflix",
+      "duration": "27:50",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "yKgWAHqmAwk",
+      "title": "System Design: Live Streaming Events like ESPN and Hotstar",
+      "duration": "5:28",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "krsuaUp__pM",
+      "title": "Design a Web Crawler System Design Interview w/ a Ex-Meta Staff Engineer",
+      "duration": "1:05:04",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "y-tA2NW4LNY",
+      "title": "Top-K System Design Interview Breakdown w/ Ex-Meta Senior Manager",
+      "duration": "1:31:38",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "LGOnP9Udffo",
+      "title": "How Facebook & YouTube Handle BILLIONS of Likes & Views!",
+      "duration": "8:16",
+      "channel": "ByteMonk"
+     },
+     {
+      "id": "yz1jtze4qr8",
+      "title": "System Design Mock Interview: Design Yelp w/ Meta Staff Engineer",
+      "duration": "38:10",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "jk3yvVfNvds",
+      "title": "Google Maps System Design Interview Question",
+      "duration": "1:01:07",
+      "channel": "codeKarle"
+     },
+     {
+      "id": "YyOXt2MEkv4",
+      "title": "Airbnb System Design | Booking.com System Design | System Design Interview Question",
+      "duration": "38:57",
+      "channel": "codeKarle"
+     },
+     {
+      "id": "1xHADtekTNg",
+      "title": "System Design Interview: Design LeetCode (Online Judge) w/ a Ex-Meta Staff Engineer",
+      "duration": "1:03:34",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "ZmhGQNcnO9o",
+      "title": "Splitwise Machine Coding Interview | Complete Design + Code",
+      "duration": "29:15",
+      "channel": "Sanket Singh"
+     },
+     {
+      "id": "NtMvNh0WFVM",
+      "title": "Amazon System Design Interview: Design Parking Garage",
+      "duration": "29:59",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "18Fg5Akhkqw",
+      "title": "System Design Interview: Design Tinder w/ a Ex-Meta Staff Engineer",
+      "duration": "1:13:22",
+      "channel": "Hello Interview"
+     },
+     {
+      "id": "_K-eupuDVEc",
+      "title": "Google system design interview: Design Spotify (with ex-Google EM)",
+      "duration": "42:13",
+      "channel": "IGotAnOffer: Engineering"
+     },
+     {
+      "id": "07BVxmVFDGY",
+      "title": "System Design Interview: TikTok architecture with @sudoCODE",
+      "duration": "45:35",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "KYExYE_9nIY",
+      "title": "Design Reddit: System Design Mock Interview",
+      "duration": "41:31",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "WNIR7eiv0Hk",
+      "title": "Atlassian Interview Question | System Design: Tagging Service",
+      "duration": "1:09:46",
+      "channel": "System Design Fight Club"
+     },
+     {
+      "id": "c1fJ0kKRNe4",
+      "title": "Algorithm Deep Dive: Realtime Audio Matching In Shazam",
+      "duration": "10:23",
+      "channel": "Gaurav Sen"
+     },
+     {
+      "id": "qo3Cq13aCa4",
+      "title": "System Design Interview: Designing a Real Time Price Feed",
+      "duration": "33:07",
+      "channel": "Justin"
+     },
+     {
+      "id": "a5rABvMQ53U",
+      "title": "Stock Trading App System Design Interview | Meta System Design",
+      "duration": "53:02",
+      "channel": "Sanket Singh"
+     },
+     {
+      "id": "aria5gmElSc",
+      "title": "Mastering Email System Design: SMTP, IMAP, POP3, and Beyond",
+      "duration": "15:40",
+      "channel": "ByteMonk"
+     },
+     {
+      "id": "6fOoXT1HYxk",
+      "title": "Design a Key-Value Store - System Design Mock Interview (with Microsoft Software Engineer)",
+      "duration": "36:30",
+      "channel": "Aced (formerly Exponent)"
+     },
+     {
+      "id": "iJLL-KPqBpM",
+      "title": "System Design Interview - Distributed Message Queue",
+      "duration": "26:28",
+      "channel": "System Design Interview"
+     },
+     {
+      "id": "pzDwYHRzEnk",
+      "title": "20: Distributed Job Scheduler | Systems Design Interview Questions With Ex-Google SWE",
+      "duration": "30:28",
+      "channel": "Jordan has no life"
+     },
+     {
+      "id": "T-8DgGQ7wUo",
+      "title": "Design Metrics Monitoring & Alerting System: System Design Interview (Stripe & Amazon Offers)",
+      "duration": "21:02",
+      "channel": "TechPrep"
+     }
+    ]
+   }
+  ]
  }
 ];
 export default COURSES;

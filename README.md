@@ -1,6 +1,6 @@
 # End-Sem Academy
 
-A course platform for VIT students' end-semester exam preparation in AIML, Cryptography & Network Security, Generative AI (MDM) and Image Processing. It has 4 courses, 22 units and 525 lectures streamed from YouTube. Only `@vit.edu` accounts can register, each confirmed with an emailed code. Progress, notes and activity are stored in Supabase.
+A course platform for VIT students' end-semester exam preparation in AIML, Cryptography & Network Security, Generative AI (MDM), Image Processing and High Level Design. It has 5 courses, 30 units and 625 lectures streamed from YouTube. Only `@vit.edu` accounts can register, each confirmed with an emailed code. Progress, notes and activity are stored in Supabase.
 
 | Path | What it is |
 |---|---|

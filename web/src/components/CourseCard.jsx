@@ -49,6 +49,17 @@ const SUBJECT_ART = {
       <path d="M14 90l26-26 18 18 16-14 32 28" strokeWidth="4" />
     </g>
   ),
+  // Architecture diagram: load balancer fanning out to servers that share a database.
+  hld: (
+    <g>
+      <rect x="42" y="10" width="36" height="18" rx="4" className="fill" />
+      {[22, 60, 98].map((x) => <path key={`a${x}`} d={`M60 28 L${x} 50`} />)}
+      {[10, 48, 86].map((x) => <rect key={x} x={x} y="50" width="24" height="20" rx="4" />)}
+      {[22, 60, 98].map((x) => <path key={`b${x}`} d={`M${x} 70 L60 86`} />)}
+      <ellipse cx="60" cy="90" rx="20" ry="6" className="fill" />
+      <path d="M40 90v16c0 3.3 9 6 20 6s20-2.7 20-6V90" />
+    </g>
+  ),
 };
 
 export function Thumb({ course, large = false }) {

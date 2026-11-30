@@ -37,6 +37,15 @@ const OUTCOMES = {
     "Extract features for recognising objects",
     "Compress images with Huffman, run-length and transform coding",
   ],
+  hld: [
+    "Follow a step-by-step framework for any system design interview",
+    "Explain DNS, TCP/UDP, load balancers, proxies and horizontal scaling",
+    "Choose between REST, GraphQL, gRPC, WebSockets and server-sent events",
+    "Pick and model the right database, indexes and caching strategy",
+    "Apply replication, sharding, consistent hashing and the CAP theorem",
+    "Use message queues, Kafka and patterns like sagas, outbox and circuit breakers",
+    "Design real systems end to end: Bitly, WhatsApp, Uber, YouTube, Ticketmaster and more",
+  ],
 };
 
 export const toSec = (d) => (d || "").split(":").reduce((acc, n) => acc * 60 + (Number(n) || 0), 0);
