@@ -16,6 +16,11 @@ const PATHS = {
   eye: <><path d="M1.8 8S4 3.8 8 3.8 14.2 8 14.2 8 12 12.2 8 12.2 1.8 8 1.8 8z" /><circle cx="8" cy="8" r="1.8" /></>,
   menu: <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" />,
   close: <path d="m4 4 8 8M12 4l-8 8" />,
+  arrow: <path d="M3 8h10M9 4l4 4-4 4" />,
+  layers: <path d="M8 2.5 14 5.5 8 8.5 2 5.5zM2 8.5l6 3 6-3M2 11l6 3 6-3" />,
+  target: <><circle cx="8" cy="8" r="5.5" /><circle cx="8" cy="8" r="2.5" /><circle cx="8" cy="8" r=".4" fill="currentColor" /></>,
+  resume: <><path d="M13.2 8A5.2 5.2 0 1 1 11.5 4.2" /><path d="M13.3 2.5v2.6h-2.6" /><path d="M6.8 6v4L10 8z" fill="currentColor" stroke="none" /></>,
+  device: <><rect x="4.5" y="1.8" width="7" height="12.4" rx="1.4" /><path d="M7.2 12h1.6" /></>,
 };
 
 export default function Icon({ name, size = 16, className = "" }) {
