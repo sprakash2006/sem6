@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation } from "rea
 import { SessionProvider, useSession } from "./lib/session";
 import { DEMO_MODE, isConfigured } from "./lib/supabase";
 import Header from "./components/Header";
+import BookLoader from "./components/BookLoader";
 import { Login, Register, Verify } from "./pages/Auth";
 import Home from "./pages/Home";
 import Landing from "./pages/Landing";
@@ -13,9 +14,7 @@ import Account from "./pages/Account";
 import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 
-function Splash() {
-  return <div className="loading-screen"><span className="spinner" aria-hidden="true" />Loading End-Sem Academy…</div>;
-}
+const Splash = () => <BookLoader />;
 
 function PageViews() {
   const { pathname } = useLocation();

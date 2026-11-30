@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import Player from "../components/Player";
 import Curriculum from "../components/Curriculum";
 import Icon from "../components/Icon";
+import BookLoader from "../components/BookLoader";
 import { Logo } from "../components/Header";
 import { useSession } from "../lib/session";
 import { backend } from "../lib/backend";
@@ -119,7 +120,7 @@ export default function Learn() {
   const onWatched = useCallback((sec) => { if (lecture) addWatch(lecture, sec); }, [lecture, addWatch]);
 
   if (!course) return <NotFound />;
-  if (!lecture) return <div className="loading-screen"><span className="spinner" aria-hidden="true" />Loading lecture…</div>;
+  if (!lecture) return <BookLoader label="Loading lecture…" />;
 
   const s = courseStats(course, progress.done);
   const isDone = !!progress.done[lecture.key];

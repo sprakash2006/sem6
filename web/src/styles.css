@@ -141,7 +141,6 @@ code { font-family: var(--mono); font-size: .88em; background: var(--sunken); pa
 .footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .footer strong { color: var(--fg); }
 .guest-actions { margin-left: auto; display: flex; gap: 8px; }
-.loading-screen { min-height: 60vh; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--muted); }
 
 /* ---------- Home ---------- */
 .welcome { background: var(--surface); border-bottom: 1px solid var(--line); }
