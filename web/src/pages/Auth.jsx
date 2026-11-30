@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from "react-router-do
 import { Logo } from "../components/Header";
 import Icon from "../components/Icon";
 import { backend } from "../lib/backend";
-import { DEMO_MODE, isVitEmail } from "../lib/supabase";
+import { DEMO_MODE, isValidEmail } from "../lib/supabase";
 import { TOTALS, fmtLong } from "../data/catalog";
 
 function AuthLayout({ title, subtitle, children }) {
@@ -13,14 +13,14 @@ function AuthLayout({ title, subtitle, children }) {
         <Logo />
         <div className="auth-pitch">
           <h2>Prepare for your end-semester exams, one unit at a time.</h2>
-          <p>Every unit of AIML, Cryptography & Network Security, Generative AI and Image Processing, organised into courses with progress tracking.</p>
+          <p>Every unit of AIML, Cryptography & Network Security, Generative AI, Image Processing and High Level Design, organised into courses with progress tracking.</p>
           <dl className="auth-stats">
             <div><dt>Courses</dt><dd className="num">{TOTALS.courses}</dd></div>
             <div><dt>Lectures</dt><dd className="num">{TOTALS.lectures}</dd></div>
             <div><dt>Of video</dt><dd className="num">{fmtLong(TOTALS.seconds)}</dd></div>
           </dl>
         </div>
-        <p className="auth-note">For students of VIT with an @vit.edu email.</p>
+        <p className="auth-note">Free for anyone with an email address.</p>
       </aside>
       <main className="auth-main">
         <div className="auth-card">
@@ -59,8 +59,7 @@ function PasswordInput({ id, value, onChange, autoComplete, invalid, describedBy
 
 const emailError = (email, touched) => {
   if (!touched || !email) return null;
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return "Enter a valid email address.";
-  if (!isVitEmail(email)) return "Use your college email ending in @vit.edu.";
+  if (!isValidEmail(email)) return "Enter a valid email address.";
   return null;
 };
 
@@ -78,7 +77,7 @@ export function Login() {
   const submit = async (e) => {
     e.preventDefault();
     setTouched(true); setError(null); setNeedsVerify(false);
-    if (!isVitEmail(email)) return;
+    if (!isValidEmail(email)) return;
     setBusy(true);
     try {
       await backend.signIn(email, password);
@@ -106,8 +105,8 @@ export function Login() {
             {needsVerify && <button type="button" className="link-btn" onClick={goVerify}>Send a new code and verify</button>}
           </div>
         )}
-        <Field id="login-email" label="College email" error={eErr}>
-          <input id="login-email" className="input" type="email" inputMode="email" autoComplete="username" placeholder="firstname.prn@vit.edu" value={email} onChange={(e) => setEmail(e.target.value)} onBlur={() => setTouched(true)} aria-invalid={!!eErr || undefined} aria-describedby={eErr ? "login-email-error" : undefined} required />
+        <Field id="login-email" label="Email" error={eErr}>
+          <input id="login-email" className="input" type="email" inputMode="email" autoComplete="username" placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} onBlur={() => setTouched(true)} aria-invalid={!!eErr || undefined} aria-describedby={eErr ? "login-email-error" : undefined} required />
         </Field>
         <Field id="login-password" label="Password">
           <PasswordInput id="login-password" value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" />
@@ -135,7 +134,7 @@ export function Register() {
 
   const errors = useMemo(() => ({
     fullName: f.fullName.trim().length < 2 ? "Enter your full name." : null,
-    email: !f.email ? "Enter your college email." : emailError(f.email, true),
+    email: !f.email ? "Enter your email." : emailError(f.email, true),
     prn: f.prn && !/^[A-Za-z0-9]{6,15}$/.test(f.prn.trim()) ? "PRN should be 6–15 letters or digits." : null,
     branch: !f.branch ? "Choose your branch." : null,
     year: !f.year ? "Choose your year." : null,
@@ -157,14 +156,14 @@ export function Register() {
   };
 
   return (
-    <AuthLayout title="Create your account" subtitle="Only @vit.edu email addresses can register.">
+    <AuthLayout title="Create your account" subtitle="Sign up with any email address.">
       <form className="form" onSubmit={submit} noValidate>
         {error && <div className="alert alert-error" role="alert"><span>{error}</span>{/exists/.test(error) && <Link to="/login">Log in</Link>}</div>}
         <Field id="reg-name" label="Full name" error={show("fullName")}>
           <input id="reg-name" className="input" autoComplete="name" value={f.fullName} onChange={set("fullName")} onBlur={touch("fullName")} aria-invalid={!!show("fullName") || undefined} />
         </Field>
-        <Field id="reg-email" label="College email" hint="We'll email you a code to confirm it." error={show("email")}>
-          <input id="reg-email" className="input" type="email" inputMode="email" autoComplete="email" placeholder="firstname.prn@vit.edu" value={f.email} onChange={set("email")} onBlur={touch("email")} aria-invalid={!!show("email") || undefined} />
+        <Field id="reg-email" label="Email" hint="We'll email you a code to confirm it." error={show("email")}>
+          <input id="reg-email" className="input" type="email" inputMode="email" autoComplete="email" placeholder="you@example.com" value={f.email} onChange={set("email")} onBlur={touch("email")} aria-invalid={!!show("email") || undefined} />
         </Field>
         <div className="field-row">
           <Field id="reg-branch" label="Branch" error={show("branch")}>
@@ -242,7 +241,7 @@ export function Verify() {
     catch (err) { setError(err.message); }
   };
 
-  if (!isVitEmail(email)) {
+  if (!isValidEmail(email)) {
     return (
       <AuthLayout title="Confirm your email" subtitle="This link is missing your email address.">
         <p className="auth-switch"><Link to="/register">Register</Link> or <Link to="/login">log in</Link> to get a new code.</p>

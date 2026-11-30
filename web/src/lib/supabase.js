@@ -12,8 +12,6 @@ export const supabase = isConfigured
   ? createClient(url, anonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } })
   : null;
 
-export const ALLOWED_DOMAIN = "vit.edu";
-
-export function isVitEmail(email) {
-  return /^[^\s@]+@vit\.edu$/i.test(String(email || "").trim());
+export function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || "").trim());
 }

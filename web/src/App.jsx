@@ -46,7 +46,7 @@ function Shell() {
       {DEMO_MODE && <div className="demo-bar">Preview mode · data stays in this browser · connect Supabase for real accounts</div>}
       <Header />
       <Outlet />
-      <footer className="footer"><div className="wrap">End-Sem Academy · Lectures are streamed from YouTube and belong to their creators.</div></footer>
+      <footer className="footer"><div className="wrap">End-Sem Academy · Lectures are streamed from YouTube and belong to their creators. Creators can ask for removal at <a href="mailto:prakashswami.dev@gmail.com">prakashswami.dev@gmail.com</a>.</div></footer>
     </>
   );
 }

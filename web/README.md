@@ -1,20 +1,19 @@
 # End-Sem Academy
 
-A course platform for VIT students' end-semester preparation: 5 courses (AIML, CNS, Generative AI, Image Processing, HLD), 30 units and 625 lectures streamed from YouTube. Only `@vit.edu` emails can register, and every account is confirmed with a 6-digit email code. Progress, notes and every action are stored in Supabase.
+A course platform for VIT students' end-semester preparation: 5 courses (AIML, CNS, Generative AI, Image Processing, HLD), 30 units and 625 lectures streamed from YouTube. Anyone can register with any email address, and every account is confirmed with a 6-digit email code. Progress, notes and every action are stored in Supabase.
 
 Built with React 18, Vite, React Router and Supabase (Auth and Postgres).
 
 ## 1. Create the database
 
 1. Create a project at [supabase.com](https://supabase.com).
-2. Open **SQL Editor → New query**, paste all of `supabase/migrations/20261129000000_init.sql` and click **Run**. It can be run again safely.
+2. Open **SQL Editor → New query**, paste all of `supabase/migrations/20261129000000_init.sql` and click **Run**, then do the same with `20261130000000_allow_any_email.sql`. Both can be run again safely.
    With the Supabase CLI you can instead run `supabase link` followed by `supabase db push`.
 
 The migration creates:
 
 | Object | Purpose |
 |---|---|
-| `enforce_vit_email` trigger on `auth.users` | Rejects any sign-up or email change that isn't `name@vit.edu`, on the server. |
 | `profiles` | Name, email, PRN, branch, year, role, verified-at, last login, login count |
 | `lecture_progress` | Completed lectures and seconds watched per lecture |
 | `course_state` | Last lecture opened in each course (for "Continue learning") |
@@ -49,12 +48,12 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173, register with your `@vit.edu` email, and enter the code from the email.
+Open http://localhost:5173, register with your email, and enter the code from the email.
 
 **Make yourself an admin:** after registering, run this in the SQL Editor:
 
 ```sql
-update public.profiles set role = 'admin' where email = 'your.name@vit.edu';
+update public.profiles set role = 'admin' where email = 'you@example.com';
 ```
 
 The **Admin** item then appears in your account menu, with every student and the latest activity.

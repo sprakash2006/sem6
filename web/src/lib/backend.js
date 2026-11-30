@@ -1,5 +1,5 @@
 // One API for the whole app. It talks to Supabase, or, in demo mode, to this browser's storage.
-import { supabase, DEMO_MODE, isVitEmail } from "./supabase";
+import { supabase, DEMO_MODE, isValidEmail } from "./supabase";
 
 const SESSION_ID = (() => {
   try {
@@ -10,12 +10,12 @@ const SESSION_ID = (() => {
   } catch { return "no-session-storage"; }
 })();
 
-const domainError = () => new Error("Only @vit.edu email addresses can use End-Sem Academy.");
+const invalidEmail = () => new Error("Enter a valid email address.");
 
 function friendly(error) {
   const msg = (error && error.message) || String(error || "");
   if (/invalid login credentials/i.test(msg)) return new Error("That email and password don't match. Check them and try again.");
-  if (/database error saving new user|only @vit\.edu/i.test(msg)) return domainError();
+  if (/database error saving new user/i.test(msg)) return new Error("We couldn't create your account. Try again.");
   if (/rate limit|too many/i.test(msg)) return new Error("Too many attempts. Wait a minute, then try again.");
   if (/token has expired|otp.*expired|invalid.*otp|token.*invalid/i.test(msg)) return new Error("That code is wrong or has expired. Check the latest email or send a new code.");
   if (/password should be at least/i.test(msg)) return new Error("Use a password with at least 8 characters.");
@@ -41,7 +41,7 @@ const sb = {
     return data;
   },
   async signUp({ email, password, fullName, prn, branch, year }) {
-    if (!isVitEmail(email)) throw domainError();
+    if (!isValidEmail(email)) throw invalidEmail();
     const { data, error } = await supabase.auth.signUp({
       email: email.trim().toLowerCase(),
       password,
@@ -63,7 +63,7 @@ const sb = {
     if (error) throw friendly(error);
   },
   async signIn(email, password) {
-    if (!isVitEmail(email)) throw domainError();
+    if (!isValidEmail(email)) throw invalidEmail();
     const { error } = await supabase.auth.signInWithPassword({ email: email.trim().toLowerCase(), password });
     if (error) {
       if (error.code === "email_not_confirmed" || /email not confirmed/i.test(error.message)) {
@@ -154,7 +154,7 @@ const demo = {
     return u ? u.profile : null;
   },
   async signUp({ email, password, fullName, prn, branch, year }) {
-    if (!isVitEmail(email)) throw domainError();
+    if (!isValidEmail(email)) throw invalidEmail();
     const users = ls.get("demo.users", {});
     const e = email.trim().toLowerCase();
     if (users[e] && users[e].verified) throw new Error("An account with this email already exists. Log in instead.");
@@ -171,7 +171,7 @@ const demo = {
   },
   async resendOtp() {},
   async signIn(email, password) {
-    if (!isVitEmail(email)) throw domainError();
+    if (!isValidEmail(email)) throw invalidEmail();
     const e = email.trim().toLowerCase();
     const u = ls.get("demo.users", {})[e];
     if (!u || u.password !== password) throw new Error("That email and password don't match. Check them and try again.");

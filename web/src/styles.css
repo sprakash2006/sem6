@@ -138,6 +138,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--sunken); pa
 .menu a:hover, .menu button:hover { background: var(--sunken); color: var(--fg); }
 .demo-bar { background: var(--warn-soft); color: var(--warn); font-size: 13px; font-weight: 500; text-align: center; padding: 6px var(--gr) 6px var(--gl); }
 .footer { border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; padding-block: 20px; margin-top: 24px; background: var(--surface); }
+.footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .loading-screen { min-height: 60vh; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--muted); }
 
 /* ---------- Home ---------- */
