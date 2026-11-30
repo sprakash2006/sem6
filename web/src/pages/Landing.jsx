@@ -72,14 +72,7 @@ export default function Landing() {
         </svg>
       </section>
 
-      {/* ---------- Subject strip ---------- */}
-      <div className="lp-strip">
-        <ul className="wrap lp-strip-inner">
-          {COURSES.map((c) => (
-            <li key={c.id}><i className={`lp-swatch t-${c.id}`} />{c.title}</li>
-          ))}
-        </ul>
-      </div>
+      <div className="lp-strip" aria-hidden="true" />
 
       {/* ---------- How it works ---------- */}
       <section className="lp-section lp-sunken" aria-labelledby="how-h">

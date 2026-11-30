@@ -216,10 +216,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--sunken); pa
 .lp-ticks .icon { color: var(--ok); }
 .lp-wave { position: absolute; left: 0; right: 0; bottom: 18px; width: 100%; height: 60px; fill: none; stroke: var(--line-strong); stroke-width: 1.4; opacity: .7; }
 
-.lp-strip { background: var(--bg); border-bottom: 1px solid var(--line); }
-.lp-strip-inner { list-style: none; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 32px; padding-block: 20px; font-size: 13.5px; font-weight: 500; color: var(--muted); }
-.lp-strip-inner li { display: inline-flex; align-items: center; gap: 8px; }
-.lp-swatch { width: 10px; height: 10px; border-radius: 3px; }
+.lp-strip { height: 62px; background: var(--bg); border-bottom: 1px solid var(--line); }
 
 .lp-section { padding-block: 80px; }
 .lp-sunken { background: var(--bg); border-block: 1px solid var(--line); }
