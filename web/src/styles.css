@@ -353,6 +353,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--sunken); pa
 .lec-divider { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; padding: 14px 16px 6px 18px; margin-top: 4px; border-top: 1px dashed var(--line-strong); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--fg); }
 .lec-divider .muted { font-weight: 500; text-transform: none; letter-spacing: 0; }
 .tag { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 4px; font-size: 11px; font-weight: 600; letter-spacing: .02em; background: var(--sunken); color: var(--muted); border: 1px solid var(--line); white-space: nowrap; }
+.lec-title .tag { vertical-align: 1px; margin-left: 4px; }
 .tag-added { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
 .tag-cpp { background: var(--ok-soft); color: var(--ok); border-color: transparent; font-family: var(--mono); }
 .tag-ref { background: var(--warn-soft); color: var(--warn); border-color: transparent; }

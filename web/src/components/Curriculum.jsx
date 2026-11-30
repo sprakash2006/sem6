@@ -68,11 +68,10 @@ export default function Curriculum({ course, done, mode = "outline", active, onT
                         <Icon name={isDone ? "check" : "play"} size={14} className={isDone ? "lec-icon is-done" : "lec-icon"} />
                       )}
                       <Link className="lec-link" to={`/learn/${course.id}/${m.mi}/${v.vi}`}>
-                        <span className="lec-title"><span className="num lec-num">{v.vi + 1}.</span> {v.title}</span>
-                        {(mode === "player" || v.tag) && (
+                        <span className="lec-title"><span className="num lec-num">{v.vi + 1}.</span> {v.title}{v.tag && <> <LectureTag lecture={v} /></>}</span>
+                        {mode === "player" && (
                           <span className="lec-sub">
-                            {mode === "player" && <><Icon name="play" size={10} /><span className="num">{v.duration || "Video"}</span></>}
-                            <LectureTag lecture={v} />
+                            <Icon name="play" size={10} /><span className="num">{v.duration || "Video"}</span>
                           </span>
                         )}
                       </Link>
