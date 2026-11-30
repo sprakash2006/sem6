@@ -67,9 +67,6 @@ export default function Landing() {
             <li><Icon name="check" size={14} /> Notes and progress saved</li>
           </ul>
         </div>
-        <svg className="lp-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 40 H340 l18 -26 l18 40 l14 -14 H760 l18 -30 l18 44 l14 -14 H1200" />
-        </svg>
       </section>
 
       <div className="lp-strip" aria-hidden="true" />
