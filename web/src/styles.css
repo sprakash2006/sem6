@@ -36,12 +36,12 @@
   --shadow-sm: 0 1px 2px rgba(56, 58, 63, .05);
   --shadow: 0 1px 2px rgba(56, 58, 63, .05), 0 6px 18px rgba(56, 58, 63, .08);
 
-  /* Course colours: palette colours and darker tones of them. */
-  --t-aiml: #09251C;
-  --t-cns: #7A2230;
-  --t-genai: #A55704;
-  --t-ip: #6E5618;
-  --t-hld: #4E3524;
+  /* Course colours: near-black tones, each with its own hue (green, wine, purple, navy, brown). */
+  --t-aiml: #04140E;
+  --t-cns: #2A0A12;
+  --t-genai: #1C0F2E;
+  --t-ip: #0B1530;
+  --t-hld: #1F140C;
 
   --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Manrope", "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
