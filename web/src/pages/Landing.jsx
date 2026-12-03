@@ -16,7 +16,7 @@ const FEATURES = [
   { icon: "check", tone: "green", title: "Progress tracking", text: "Tick off lectures as you go and see how far through each course you are at a glance." },
   { icon: "note", tone: "amber", title: "Private notes", text: "Keep your own notes next to every lecture. They're saved to your account, visible only to you." },
   { icon: "resume", tone: "rose", title: "Resume where you left off", text: "Come back the night before the exam and jump straight to the next lecture you haven't watched." },
-  { icon: "device", tone: "teal", title: "Works on any device", text: "Phone, tablet or laptop, in light or dark mode. Your progress follows you everywhere." },
+  { icon: "device", tone: "teal", title: "Works on any device", text: "Phone, tablet or laptop. Your progress follows you everywhere." },
 ];
 
 const WHILE_STUDYING = [

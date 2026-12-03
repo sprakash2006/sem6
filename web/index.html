@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>End-Sem Academy</title>
     <meta name="description" content="End-semester preparation courses: AIML, Cryptography & Network Security, Generative AI, Image Processing and High Level Design, unit by unit." />
-    <meta name="theme-color" content="#16191F" />
+    <meta name="theme-color" content="#FFFAFA" />
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32" />
@@ -21,23 +21,20 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" />
 
     <!-- Book loader: inline so it shows before the app's CSS and JavaScript load. Also used by src/components/BookLoader.jsx. -->
     <style>
-      .book-loader { --bl-bg: #f7f8fa; --bl-page: #ffffff; --bl-edge: #2547c9; --bl-line: #c9d3f5; --bl-text: #5b6270;
+      .book-loader { --bl-bg: #FFFAFA; --bl-page: #FFFAFA; --bl-edge: #09251C; --bl-line: #F3D2AF; --bl-text: rgba(0, 0, 0, .66);
         min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
-        color: var(--bl-text); font: 500 14px/1.4 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+        color: var(--bl-text); font: 500 14px/1.4 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
       body > #root > .book-loader { min-height: 100vh; background: var(--bl-bg); }
-      @media (prefers-color-scheme: dark) {
-        .book-loader { --bl-bg: #0f1115; --bl-page: #171a21; --bl-edge: #8aa3ff; --bl-line: #2f3a5e; --bl-text: #a2a9b6; }
-      }
       .book { position: relative; width: 112px; height: 76px; perspective: 520px; }
       .book-side, .book-flip { position: absolute; top: 0; width: 50%; height: 100%; box-sizing: border-box;
         background-color: var(--bl-page); border: 2px solid var(--bl-edge);
-        background-image: repeating-linear-gradient(to bottom, transparent 0 13px, var(--bl-line) 13px 15px);
-        background-clip: padding-box; background-origin: padding-box; background-size: calc(100% - 16px) calc(100% - 18px);
-        background-position: 8px 10px; background-repeat: no-repeat; }
+        overflow: hidden; }
+      .book-side::before, .book-flip::before { content: ""; position: absolute; left: 7px; right: 7px; top: 14px; height: 2px;
+        background: var(--bl-line); box-shadow: 0 15px 0 var(--bl-line), 0 30px 0 var(--bl-line), 0 45px 0 var(--bl-line); }
       .book-left { left: 0; border-radius: 6px 0 0 6px; }
       .book-right, .book-flip { right: 0; border-radius: 0 6px 6px 0; }
       .book-flip { transform-origin: left center; animation: book-flip 2.4s cubic-bezier(.45, .05, .35, 1) infinite; }

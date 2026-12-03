@@ -48,8 +48,9 @@ YouTube playlist pages can be read without an API key (the `ytInitialData` JSON 
 
 ## Look and feel
 
-- Fonts: Inter (body), Plus Jakarta Sans (headings), IBM Plex Mono.
-- Colours live as CSS variables in `web/src/styles.css`: accent blue `#2547c9`, ink `#16191f`, and one colour per course (`--t-aiml`, `--t-cns`, `--t-genai`, `--t-ip`, `--t-hld`). Light and dark mode both follow the system setting.
+- Fonts: IBM Plex Sans (body), Manrope (headings), IBM Plex Mono.
+- Palette (CSS variables in `web/src/styles.css`): forest `#09251C` (primary buttons, brand mark, active states), amber `#A55704` (links, accents), sand `#F3D2AF` and cream `#F8EADC` (small accents only). Backgrounds are snow white `#FFFAFA` (subtle fills `#F7F5F5`), never pure white and never cream: cream and sand only on small accents (icon tiles, tags, pills). Any other colour is a darker tone (crimson `#7A2230` for errors). One colour per course (`--t-aiml`, `--t-cns`, `--t-genai`, `--t-ip`, `--t-hld`).
+- Light mode only. Text is black (secondary text is black at lower opacity); borders and shadows use graphite `#383A3F`. No gradients, glows or decorative motion.
 - Icons are the small inline stroke SVGs in `web/src/components/Icon.jsx`; no emoji in the UI.
 
 ## Working conventions
